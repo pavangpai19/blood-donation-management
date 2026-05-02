@@ -1,0 +1,99 @@
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.dashboard-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+
+.dashboard-main-row {
+  display: grid;
+  grid-template-columns: 1fr 290px;
+  gap: 18px;
+}
+
+.dashboard-inventory {
+  /* Inherits .card */
+}
+
+.dashboard-inventory-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-secondary);
+  margin-bottom: 12px;
+}
+
+.dashboard-inventory-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 7px;
+}
+
+.dashboard-inventory-label {
+  width: 32px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.dashboard-inventory-track {
+  flex: 1;
+  height: 5px;
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 3px;
+}
+
+.dashboard-inventory-fill {
+  height: 100%;
+  border-radius: 3px;
+}
+
+.dashboard-inventory-count {
+  font-size: 12px;
+  color: var(--text-muted);
+  width: 24px;
+  text-align: right;
+}
+
+.dashboard-section-title {
+  font-weight: 700;
+  font-size: 14px;
+  margin-bottom: 14px;
+}
+
+.dashboard-donors-grid {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.dashboard-donor-card {
+  flex: 1 1 180px;
+  background: var(--bg-surface);
+  border-radius: var(--radius-xl);
+  padding: 12px 14px;
+  border: 1px solid rgba(6, 214, 160, 0.14);
+}
+
+.dashboard-donor-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 5px;
+}
+
+.dashboard-donor-meta {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-bottom: 10px;
+}
+
+.dashboard-donor-btn {
+  width: 100%;
+  padding: 7px;
+  font-size: 12px;
+}

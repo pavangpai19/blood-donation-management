@@ -1,0 +1,16 @@
+.chip {
+  background: var(--bg-surface);
+  border-radius: var(--radius-lg);
+  padding: 8px 14px;
+}
+
+.chip-label {
+  font-size: 11px;
+  color: var(--text-dim);
+  margin-bottom: 3px;
+}
+
+.chip-value {
+  font-weight: 700;
+  font-size: 14px;
+}

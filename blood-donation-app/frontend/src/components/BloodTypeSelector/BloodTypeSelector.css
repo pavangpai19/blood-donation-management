@@ -1,0 +1,24 @@
+.blood-type-selector {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.blood-type-btn {
+  padding: 7px 13px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-medium);
+  background: transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 13px;
+  font-family: inherit;
+  transition: all 0.15s;
+}
+
+.blood-type-btn.active {
+  border-color: var(--color-red);
+  background: rgba(230, 57, 70, 0.13);
+  color: var(--color-red);
+}

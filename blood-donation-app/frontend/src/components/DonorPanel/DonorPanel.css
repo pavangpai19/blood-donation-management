@@ -1,0 +1,108 @@
+.donor-panel-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+}
+
+.donor-panel {
+  position: absolute;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: 380px;
+  background: #0d1422;
+  border-left: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: -24px 0 60px rgba(0, 0, 0, 0.5);
+  overflow-y: auto;
+}
+
+.donor-panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 20px 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.donor-panel-close {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.06);
+  border: none;
+  color: rgba(255, 255, 255, 0.5);
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.donor-panel-body {
+  padding: 20px;
+}
+
+.donor-panel-avatar-section {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.donor-panel-avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, rgba(230, 57, 70, 0.19), rgba(67, 97, 238, 0.19));
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  margin: 0 auto 10px;
+}
+
+.donor-panel-blood-badge {
+  background: rgba(230, 57, 70, 0.13);
+  border: 1px solid rgba(230, 57, 70, 0.33);
+  border-radius: var(--radius-md);
+  padding: 3px 14px;
+  display: inline-block;
+  font-weight: 900;
+  font-size: 20px;
+  color: var(--color-red);
+  margin-top: 6px;
+}
+
+.donor-panel-details {
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: var(--radius-xl);
+  padding: 14px;
+  margin-bottom: 12px;
+}
+
+.donor-panel-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+  font-size: 13px;
+}
+
+.donor-panel-row-label {
+  color: var(--text-muted);
+}
+
+.donor-panel-row-value {
+  font-weight: 600;
+}
+
+.donor-panel-status {
+  padding: 9px 12px;
+  border-radius: 9px;
+  border: 1px solid;
+  text-align: center;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.donor-panel-request-btn {
+  width: 100%;
+  padding: 13px;
+  font-size: 15px;
+}

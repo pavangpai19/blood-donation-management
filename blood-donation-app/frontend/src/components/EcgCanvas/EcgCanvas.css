@@ -1,0 +1,41 @@
+.ecg-canvas-wrapper {
+  /* inherits .card from parent */
+}
+
+.ecg-canvas-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.ecg-canvas-title {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.ecg-canvas-live-tag {
+  font-size: 11px;
+  color: var(--color-green);
+  background: rgba(6, 214, 160, 0.13);
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  font-weight: 600;
+}
+
+.ecg-canvas {
+  width: 100%;
+  border-radius: var(--radius-md);
+  display: block;
+}
+
+.ecg-canvas-footer {
+  display: flex;
+  gap: 18px;
+  margin-top: 8px;
+}
+
+.ecg-canvas-footer span {
+  font-size: 12px;
+  color: var(--text-dim);
+}
